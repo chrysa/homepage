@@ -52,3 +52,11 @@ site*/
 
 # venv
 .venv/
+
+# prism-ai-lint: keep secrets and local config out of git
+.env
+.env.*
+!.env.example
+*.key
+secrets/
+.claude/settings.local.json
