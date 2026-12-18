@@ -21,7 +21,16 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Cerrar sesión"
+        "signout": "Cerrar sesión",
+        "loginRequired": "Se requiere inicio de sesión",
+        "loginDescription": "Inicia sesión para ver tu panel de control.",
+        "signIn": "Registrarse",
+        "password": "Contraseña",
+        "loginVia": "Iniciar sesión vía {{provider}}",
+        "redirecting": "Redirigiendo a {{provider}}",
+        "invalidPassword": "Contraseña incorrecta. Inténtelo de nuevo.",
+        "authenticationError": "Error de autenticación",
+        "authenticationErrorDescription": "La autenticación está deshabilitada o mal configurada."
     },
     "widget": {
         "missing_type": "Falta el tipo de widget: {{type}}",
@@ -100,11 +109,11 @@
         "not_found": "No encontrado",
         "exited": "Terminado",
         "partial": "Parcial",
-        "created": "Created",
-        "paused": "Paused",
-        "restarting": "Restarting",
-        "removing": "Removing",
-        "dead": "Dead"
+        "created": "Creado",
+        "paused": "Pausado",
+        "restarting": "Reiniciando",
+        "removing": "Eliminando",
+        "dead": "Muerto"
     },
     "ping": {
         "error": "Error",
@@ -254,7 +263,18 @@
         "download": "Descarga",
         "upload": "Subida",
         "leech": "Descargando",
-        "seed": "Semillas"
+        "seed": "Semillas",
+        "complete": "Complete"
+    },
+    "qui": {
+        "leech": "Sanguijuela",
+        "download": "Descargar",
+        "seed": "Semilla",
+        "upload": "Subir",
+        "total": "Total",
+        "errored": "Con error",
+        "ratio": "Ratio",
+        "freeSpace": "Libre"
     },
     "qnap": {
         "cpuUsage": "Uso de la CPU",
@@ -348,7 +368,10 @@
     "portainer": {
         "running": "En ejecución",
         "stopped": "Detenido",
-        "total": "Total"
+        "total": "Total",
+        "applications": "Aplicaciones",
+        "services": "Servicios",
+        "namespaces": "Espacios de nombres"
     },
     "suwayomi": {
         "download": "Descargado",
@@ -469,7 +492,8 @@
         "version": "Versión",
         "status": "Estado",
         "up": "En línea",
-        "down": "Fuera de línea"
+        "down": "Fuera de línea",
+        "latency": "Latency"
     },
     "miniflux": {
         "read": "Leer",
@@ -780,7 +804,8 @@
         "queue": "Cola",
         "processing": "Procesando",
         "processed": "Procesado",
-        "time": "Tiempo"
+        "time": "Tiempo",
+        "failed": "Fallido"
     },
     "firefly": {
         "networth": "Patrimonio neto",
@@ -856,6 +881,14 @@
     "booklore": {
         "libraries": "Librerías",
         "books": "Libros",
+        "reading": "Lectura",
+        "finished": "Finalizado"
+    },
+    "bookorbit": {
+        "books": "Libros",
+        "authors": "Autores",
+        "series": "Series",
+        "storage": "Almacenamiento",
         "reading": "Lectura",
         "finished": "Finalizado"
     },
@@ -968,6 +1001,11 @@
         "movieReclaimable": "Película recuperable",
         "showReclaimable": "Series recuperables",
         "totalCapacity": "Capacidad total"
+    },
+    "netbird": {
+        "online": "Dispositivos conectados",
+        "users": "Usuarios",
+        "login_expired": "La sesión ha caducado"
     },
     "netdata": {
         "warnings": "Advertencias",
@@ -1107,7 +1145,15 @@
         "cpu": "CPU",
         "memory": "MEM",
         "disk": "Disco",
-        "network": "RED"
+        "network": "RED",
+        "temp": "Temperatura",
+        "load": "Carga",
+        "gpu": "GPU",
+        "uptime": "Tiempo activo",
+        "services": "Servicios",
+        "updates": "Actualizaciones",
+        "battery": "Batería",
+        "agent": "Agente"
     },
     "argocd": {
         "apps": "Apps",
@@ -1258,5 +1304,8 @@
         "wanted": "Buscado",
         "queued": "En cola",
         "leagues": "Ligas"
+    },
+    "feed": {
+        "noItems": "No hay elementos"
     }
 }

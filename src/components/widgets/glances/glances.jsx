@@ -4,13 +4,12 @@ import { useContext } from "react";
 import { FaMemory, FaRegClock, FaThermometerHalf } from "react-icons/fa";
 import { FiCpu, FiHardDrive } from "react-icons/fi";
 import useSWR from "swr";
+import { SettingsContext } from "utils/contexts/settings";
 
 import Error from "../widget/error";
 import Resource from "../widget/resource";
 import Resources from "../widget/resources";
 import WidgetLabel from "../widget/widget_label";
-
-import { SettingsContext } from "utils/contexts/settings";
 
 const defaultCpuSensorLabels = ["cpu_thermal", "Core", "Tctl", "Temperature"];
 
@@ -170,7 +169,11 @@ export default function Widget({ options }) {
       {options.uptime && data.uptime && (
         <Resource
           icon={FaRegClock}
-          value={data.uptime.replace(" days,", t("glances.days")).replace(/:\d\d:\d\d$/g, t("glances.hours"))}
+          value={
+            data.uptime.seconds !== undefined
+              ? t("common.duration", { value: data.uptime.seconds })
+              : data.uptime.replace(" days,", t("glances.days")).replace(/:\d\d:\d\d$/g, t("glances.hours"))
+          }
           label={t("glances.uptime")}
           percentage={Math.round((new Date().getSeconds() / 60) * 100).toString()}
         />
