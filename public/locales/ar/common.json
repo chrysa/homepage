@@ -21,7 +21,16 @@
         "seconds": "ث"
     },
     "auth": {
-        "signout": "Sign out"
+        "signout": "Sign out",
+        "loginRequired": "Login Required",
+        "loginDescription": "Login to view your dashboard.",
+        "signIn": "Sign in",
+        "password": "Password",
+        "loginVia": "Login via {{provider}}",
+        "redirecting": "Redirecting to {{provider}}",
+        "invalidPassword": "Invalid password. Please try again.",
+        "authenticationError": "Authentication error",
+        "authenticationErrorDescription": "Auth is disabled or misconfigured."
     },
     "widget": {
         "missing_type": "نوع القطعة مفقود: {{type}}",
@@ -254,7 +263,18 @@
         "download": "التنزيل",
         "upload": "الرفع",
         "leech": "المُستهلكون",
-        "seed": "المُزوِّدين"
+        "seed": "المُزوِّدين",
+        "complete": "Complete"
+    },
+    "qui": {
+        "leech": "Leech",
+        "download": "Download",
+        "seed": "Seed",
+        "upload": "Upload",
+        "total": "Total",
+        "errored": "Errored",
+        "ratio": "Ratio",
+        "freeSpace": "Free"
     },
     "qnap": {
         "cpuUsage": "استهلاك المعالج",
@@ -348,7 +368,10 @@
     "portainer": {
         "running": "قيد العمل",
         "stopped": "متوقف",
-        "total": "الإجمالي"
+        "total": "الإجمالي",
+        "applications": "Applications",
+        "services": "Services",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "مُنزل",
@@ -469,7 +492,8 @@
         "version": "الإصدار",
         "status": "الحالة",
         "up": "مُتّصل",
-        "down": "غير متصل"
+        "down": "غير متصل",
+        "latency": "Latency"
     },
     "miniflux": {
         "read": "قراءة",
@@ -780,7 +804,8 @@
         "queue": "الطابور",
         "processing": "قيد المعالجة",
         "processed": "مُعَالَج",
-        "time": "الوقت"
+        "time": "الوقت",
+        "failed": "Failed"
     },
     "firefly": {
         "networth": "صافي القيمة",
@@ -858,6 +883,14 @@
         "books": "الكتب",
         "reading": "أقرأُه",
         "finished": "منتهي"
+    },
+    "bookorbit": {
+        "books": "Books",
+        "authors": "Authors",
+        "series": "Series",
+        "storage": "Storage",
+        "reading": "Reading",
+        "finished": "Finished"
     },
     "jdownloader": {
         "downloadCount": "الطابور",
@@ -968,6 +1001,11 @@
         "movieReclaimable": "Movie Reclaimable",
         "showReclaimable": "Show Reclaimable",
         "totalCapacity": "Total Capacity"
+    },
+    "netbird": {
+        "online": "Online Peers",
+        "users": "Users",
+        "login_expired": "Login Expired"
     },
     "netdata": {
         "warnings": "تحذيرات",
@@ -1107,7 +1145,15 @@
         "cpu": "المعالج",
         "memory": "الذاكرة",
         "disk": "القرص",
-        "network": "الشبكة"
+        "network": "الشبكة",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Uptime",
+        "services": "Services",
+        "updates": "Updates",
+        "battery": "Battery",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "التطبيقات",
@@ -1258,5 +1304,8 @@
         "wanted": "Wanted",
         "queued": "Queued",
         "leagues": "Leagues"
+    },
+    "feed": {
+        "noItems": "No items"
     }
 }
