@@ -21,7 +21,16 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Odhlásiť sa"
+        "signout": "Odhlásiť sa",
+        "loginRequired": "Vyžaduje sa prihlásenie",
+        "loginDescription": "Prihláste sa, aby ste mohli zobraziť svoj ovládací panel.",
+        "signIn": "Prihlásiť sa",
+        "password": "Heslo",
+        "loginVia": "Prihlásiť sa cez {{provider}}",
+        "redirecting": "Presmerovanie na {{provider}}",
+        "invalidPassword": "Neplatné heslo. Skúste to prosím znova.",
+        "authenticationError": "Chyba overenia",
+        "authenticationErrorDescription": "Auth is disabled or misconfigured."
     },
     "widget": {
         "missing_type": "Chýba typ widgetu: {{type}}",
@@ -72,7 +81,7 @@
         "empty_data": "Stav podsystému neznámy"
     },
     "unifi_drive": {
-        "healthy": "Healthy",
+        "healthy": "Zdravý",
         "degraded": "Degraded",
         "no_data": "No storage data available"
     },
@@ -100,11 +109,11 @@
         "not_found": "Nenájdené",
         "exited": "Ukončené",
         "partial": "Čiastočný",
-        "created": "Created",
-        "paused": "Paused",
-        "restarting": "Restarting",
-        "removing": "Removing",
-        "dead": "Dead"
+        "created": "Vytvorené",
+        "paused": "Pozastavené",
+        "restarting": "Reštartuje sa",
+        "removing": "Odstraňuje sa",
+        "dead": "Mŕtve"
     },
     "ping": {
         "error": "Chyba",
@@ -254,7 +263,18 @@
         "download": "Download",
         "upload": "Nahrávanie",
         "leech": "Leech",
-        "seed": "Seed"
+        "seed": "Seed",
+        "complete": "Complete"
+    },
+    "qui": {
+        "leech": "Leech",
+        "download": "Download",
+        "seed": "Seed",
+        "upload": "Upload",
+        "total": "Celkom",
+        "errored": "Errored",
+        "ratio": "Pomer",
+        "freeSpace": "Free"
     },
     "qnap": {
         "cpuUsage": "Využitie CPU",
@@ -348,7 +368,10 @@
     "portainer": {
         "running": "Beží",
         "stopped": "Zastavené",
-        "total": "Celkom"
+        "total": "Celkom",
+        "applications": "Aplikácie",
+        "services": "Služby",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "Downloaded",
@@ -469,7 +492,8 @@
         "version": "Verzia",
         "status": "Stav",
         "up": "Online",
-        "down": "Nedostupné"
+        "down": "Nedostupné",
+        "latency": "Latency"
     },
     "miniflux": {
         "read": "Prečítané",
@@ -780,7 +804,8 @@
         "queue": "Poradie",
         "processing": "Processing",
         "processed": "Spracované",
-        "time": "Čas"
+        "time": "Čas",
+        "failed": "Zlyhalo"
     },
     "firefly": {
         "networth": "Net Worth",
@@ -856,6 +881,14 @@
     "booklore": {
         "libraries": "Libraries",
         "books": "Books",
+        "reading": "Reading",
+        "finished": "Finished"
+    },
+    "bookorbit": {
+        "books": "Books",
+        "authors": "Authors",
+        "series": "Series",
+        "storage": "Úložisko",
         "reading": "Reading",
         "finished": "Finished"
     },
@@ -968,6 +1001,11 @@
         "movieReclaimable": "Movie Reclaimable",
         "showReclaimable": "Show Reclaimable",
         "totalCapacity": "Celková kapacita"
+    },
+    "netbird": {
+        "online": "Online Peers",
+        "users": "Používateľov",
+        "login_expired": "Prihlásenie vypršalo"
     },
     "netdata": {
         "warnings": "Upozornenia",
@@ -1107,7 +1145,15 @@
         "cpu": "CPU",
         "memory": "RAM",
         "disk": "Disk",
-        "network": "NET"
+        "network": "NET",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Dostupnosť",
+        "services": "Služby",
+        "updates": "Aktualizácie",
+        "battery": "Batéria",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "Apps",
@@ -1258,5 +1304,8 @@
         "wanted": "Wanted",
         "queued": "V poradí",
         "leagues": "Leagues"
+    },
+    "feed": {
+        "noItems": "Žiadne položky"
     }
 }

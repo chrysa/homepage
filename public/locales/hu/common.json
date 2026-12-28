@@ -21,7 +21,16 @@
         "seconds": "mp"
     },
     "auth": {
-        "signout": "Sign out"
+        "signout": "Sign out",
+        "loginRequired": "Login Required",
+        "loginDescription": "Login to view your dashboard.",
+        "signIn": "Sign in",
+        "password": "Password",
+        "loginVia": "Login via {{provider}}",
+        "redirecting": "Redirecting to {{provider}}",
+        "invalidPassword": "Invalid password. Please try again.",
+        "authenticationError": "Authentication error",
+        "authenticationErrorDescription": "Auth is disabled or misconfigured."
     },
     "widget": {
         "missing_type": "Hiányzó Widget Típus: {{type}}",
@@ -254,7 +263,18 @@
         "download": "Letöltés",
         "upload": "Feltöltés",
         "leech": "Leech",
-        "seed": "Seed"
+        "seed": "Seed",
+        "complete": "Complete"
+    },
+    "qui": {
+        "leech": "Leech",
+        "download": "Download",
+        "seed": "Seed",
+        "upload": "Upload",
+        "total": "Total",
+        "errored": "Errored",
+        "ratio": "Ratio",
+        "freeSpace": "Free"
     },
     "qnap": {
         "cpuUsage": "Processzor Használat",
@@ -348,7 +368,10 @@
     "portainer": {
         "running": "Folyamatban",
         "stopped": "Megállított",
-        "total": "Összes"
+        "total": "Összes",
+        "applications": "Applications",
+        "services": "Services",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "Letöltött",
@@ -469,7 +492,8 @@
         "version": "Verzió",
         "status": "Státusz",
         "up": "Kapcsolódva",
-        "down": "Nem elérhető"
+        "down": "Nem elérhető",
+        "latency": "Latency"
     },
     "miniflux": {
         "read": "Olvasott",
@@ -780,7 +804,8 @@
         "queue": "Sorban",
         "processing": "Feldolgozás alatt",
         "processed": "Feldolgozott",
-        "time": "Idő"
+        "time": "Idő",
+        "failed": "Failed"
     },
     "firefly": {
         "networth": "Nettó érték",
@@ -856,6 +881,14 @@
     "booklore": {
         "libraries": "Libraries",
         "books": "Books",
+        "reading": "Reading",
+        "finished": "Finished"
+    },
+    "bookorbit": {
+        "books": "Books",
+        "authors": "Authors",
+        "series": "Series",
+        "storage": "Storage",
         "reading": "Reading",
         "finished": "Finished"
     },
@@ -968,6 +1001,11 @@
         "movieReclaimable": "Movie Reclaimable",
         "showReclaimable": "Show Reclaimable",
         "totalCapacity": "Total Capacity"
+    },
+    "netbird": {
+        "online": "Online Peers",
+        "users": "Users",
+        "login_expired": "Login Expired"
     },
     "netdata": {
         "warnings": "Figyelmeztetések",
@@ -1107,7 +1145,15 @@
         "cpu": "CPU",
         "memory": "MEM",
         "disk": "Lemez",
-        "network": "Hálózat"
+        "network": "Hálózat",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Uptime",
+        "services": "Services",
+        "updates": "Updates",
+        "battery": "Battery",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "Alkalmazások",
@@ -1258,5 +1304,8 @@
         "wanted": "Wanted",
         "queued": "Queued",
         "leagues": "Leagues"
+    },
+    "feed": {
+        "noItems": "No items"
     }
 }

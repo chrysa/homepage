@@ -1,9 +1,9 @@
+import ResolvedIcon from "components/resolvedicon";
 import { useTranslation } from "next-i18next/pages";
 
 import Block from "../components/block";
 import Container from "../components/container";
 
-import ResolvedIcon from "components/resolvedicon";
 import { parseVersionForUrl } from "utils/proxy/api-helpers";
 import useWidgetAPI from "utils/proxy/use-widget-api";
 
@@ -23,11 +23,11 @@ export default function Component({ service }) {
   const { t } = useTranslation();
   const { widget } = service;
   const { chart, refreshInterval = defaultInterval, version = 3 } = widget;
-  const apiVersion = parseVersionForUrl(version, 3);
+  const widgetVersion = parseVersionForUrl(version, 3);
 
-  const memoryInfoKey = apiVersion === 3 ? 0 : "rss";
+  const memoryInfoKey = widgetVersion === 3 ? 0 : "rss";
 
-  const { data, error } = useWidgetAPI(service.widget, `${apiVersion}/processlist`, {
+  const { data, error } = useWidgetAPI(service.widget, `${widgetVersion}/processlist`, {
     refreshInterval: Math.max(defaultInterval, refreshInterval),
   });
 

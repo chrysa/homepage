@@ -19,9 +19,9 @@ export default function Component({ service }) {
   const { t } = useTranslation();
   const { widget } = service;
   const { chart, refreshInterval = defaultInterval, pointsLimit = defaultPointsLimit, version = 3 } = widget;
-  const apiVersion = parseVersionForUrl(version, 3);
+  const widgetVersion = parseVersionForUrl(version, 3);
 
-  const [dataPoints, addDataPoint] = useDataPoints(pointsLimit, { value: 0 });
+  const [dataPoints, addDataPoint] = useDataPoints(pointsLimit, { value: null });
 
   const handleData = useCallback(
     (newData) => {
@@ -32,14 +32,14 @@ export default function Component({ service }) {
 
   const { data, error } = useWidgetAPI(
     service.widget,
-    `${apiVersion}/cpu`,
+    `${widgetVersion}/cpu`,
     {
       refreshInterval: Math.max(defaultInterval, refreshInterval),
     },
     { onSuccess: handleData },
   );
 
-  const { data: quicklookData, error: quicklookError } = useWidgetAPI(service.widget, `${apiVersion}/quicklook`);
+  const { data: quicklookData, error: quicklookError } = useWidgetAPI(service.widget, `${widgetVersion}/quicklook`);
 
   if (error) {
     return <Container error={error} widget={widget} />;
@@ -57,6 +57,8 @@ export default function Component({ service }) {
     <Container chart={chart}>
       {chart && (
         <Chart
+          chartMin={widget.chartMin}
+          chartMax={widget.chartMax}
           dataPoints={dataPoints}
           label={[t("resources.used")]}
           formatter={(value) =>

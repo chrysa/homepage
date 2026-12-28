@@ -21,7 +21,16 @@
         "seconds": "s"
     },
     "auth": {
-        "signout": "Sign out"
+        "signout": "Uitloggen",
+        "loginRequired": "Inloggen vereist",
+        "loginDescription": "Log in om uw dashboard te bekijken.",
+        "signIn": "Inloggen",
+        "password": "Wachtwoord",
+        "loginVia": "Inloggen via {{provider}}",
+        "redirecting": "Doorverwijzen naar {{provider}}",
+        "invalidPassword": "Ongeldig wachtwoord. Probeer het opnieuw.",
+        "authenticationError": "Verificatiefout",
+        "authenticationErrorDescription": "Authenticatie is uitgeschakeld of onjuist geconfigureerd."
     },
     "widget": {
         "missing_type": "Ontbrekende Widget Type: {{type}}",
@@ -40,8 +49,8 @@
     },
     "search": {
         "placeholder": "Zoeken…",
-        "provider": "Search engine: {{name}}",
-        "select_provider": "Select search engine"
+        "provider": "Zoekmachine: {{name}}",
+        "select_provider": "Selecteer zoekmachine"
     },
     "resources": {
         "cpu": "CPU",
@@ -100,11 +109,11 @@
         "not_found": "Niet Gevonden",
         "exited": "Gestopt",
         "partial": "Gedeeltelijk",
-        "created": "Created",
-        "paused": "Paused",
-        "restarting": "Restarting",
-        "removing": "Removing",
-        "dead": "Dead"
+        "created": "Aangemaakt",
+        "paused": "Gepauzeerd",
+        "restarting": "Herstarten",
+        "removing": "Bezig met verwijderen",
+        "dead": "Dood"
     },
     "ping": {
         "error": "Fout",
@@ -254,7 +263,18 @@
         "download": "Download",
         "upload": "Upload",
         "leech": "Leech",
-        "seed": "Delen"
+        "seed": "Delen",
+        "complete": "Complete"
+    },
+    "qui": {
+        "leech": "Leech",
+        "download": "Download",
+        "seed": "Seed",
+        "upload": "Upload",
+        "total": "Totaal",
+        "errored": "Mislukt",
+        "ratio": "Verhouding",
+        "freeSpace": "Vrij"
     },
     "qnap": {
         "cpuUsage": "CPU Verbruik",
@@ -348,7 +368,10 @@
     "portainer": {
         "running": "Actief",
         "stopped": "Gestopt",
-        "total": "Totaal"
+        "total": "Totaal",
+        "applications": "Applicaties",
+        "services": "Diensten",
+        "namespaces": "Namespaces"
     },
     "suwayomi": {
         "download": "Gedownload",
@@ -469,7 +492,8 @@
         "version": "Versie",
         "status": "Status",
         "up": "Online",
-        "down": "Offline"
+        "down": "Offline",
+        "latency": "Latency"
     },
     "miniflux": {
         "read": "Gelezen",
@@ -780,7 +804,8 @@
         "queue": "Wachtrij",
         "processing": "Verwerken",
         "processed": "Verwerkt",
-        "time": "Tijd"
+        "time": "Tijd",
+        "failed": "Failed"
     },
     "firefly": {
         "networth": "Totaal eigen vermogen",
@@ -858,6 +883,14 @@
         "books": "Boeken",
         "reading": "Lezen",
         "finished": "Voltooid"
+    },
+    "bookorbit": {
+        "books": "Books",
+        "authors": "Authors",
+        "series": "Series",
+        "storage": "Storage",
+        "reading": "Reading",
+        "finished": "Finished"
     },
     "jdownloader": {
         "downloadCount": "Wachtrij",
@@ -968,6 +1001,11 @@
         "movieReclaimable": "Film herroepbaar",
         "showReclaimable": "Serie herroepbaar",
         "totalCapacity": "Totale capaciteit"
+    },
+    "netbird": {
+        "online": "Online Peers",
+        "users": "Users",
+        "login_expired": "Login Expired"
     },
     "netdata": {
         "warnings": "Waarschuwingen",
@@ -1107,7 +1145,15 @@
         "cpu": "CPU",
         "memory": "GEH",
         "disk": "Schijf",
-        "network": "NET"
+        "network": "NET",
+        "temp": "Temp",
+        "load": "Load",
+        "gpu": "GPU",
+        "uptime": "Uptime",
+        "services": "Services",
+        "updates": "Updates",
+        "battery": "Battery",
+        "agent": "Agent"
     },
     "argocd": {
         "apps": "Apps",
@@ -1258,5 +1304,8 @@
         "wanted": "Gewenst",
         "queued": "In de wachtrij",
         "leagues": "Competities"
+    },
+    "feed": {
+        "noItems": "No items"
     }
 }
